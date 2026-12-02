@@ -1934,3 +1934,17 @@ body > div:first-of-type > footer {
 .pricing-cta:focus-visible { outline: 3px solid #3b1010; outline-offset: 3px; }
 .pricing-note a { text-decoration: underline; font-weight: 700; }
 @media (max-width: 640px) { .pricing-grid { grid-template-columns: 1fr; } .pricing-card { padding: 1.5rem; } }
+
+/* Decorative QR companions keep both supported scan formats visible. */
+.code-pair { display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.qr-companion { display: block; width: 36px; height: 36px; flex: 0 0 auto; border-radius: 4px; }
+.proof-code-pair { display: flex; align-items: center; gap: 12px; margin-top: 6px; }
+.proof-code-pair i { flex: 1 1 auto; min-width: 0; margin-top: 0; height: 44px; }
+.proof-code-pair .qr-companion { width: 52px; height: 52px; }
+.scan-format-badge { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 12px; margin: 12px 0 0; padding: 9px 12px; border-radius: 12px; background: #fff; color: #7f0000; font-size: .8rem; font-weight: 700; line-height: 1.4; }
+.scan-demo-media { min-width: 0; }
+.scan-demo-media .scan-format-badge { max-width: 300px; margin-inline: auto; }
+@media (max-width: 480px) {
+  .app-window-caption { flex-wrap: wrap; }
+  .app-window-caption > span:last-child { flex: 1 1 150px; }
+}
