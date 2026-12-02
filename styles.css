@@ -1919,3 +1919,18 @@ body > div:first-of-type > footer {
   body > div:first-of-type > header h1 { font-size: clamp(3rem, 5vw, 5rem); }
   body > div:first-of-type > main > h2 { font-size: 2.75rem; }
 }
+
+/* Subscription pricing */
+.pricing-section { margin: 4rem 0; scroll-margin-top: 6rem; }
+.pricing-intro, .pricing-note { color: #fff; line-height: 1.6; margin: 1rem 0; }
+.pricing-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+.pricing-card { background: #fff; color: #3b1010; border-radius: 1.5rem; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.pricing-card h3 { font-size: 1.4rem; font-weight: 700; }
+.pricing-card-annual { border: 3px solid #ffcdd2; }
+.pricing-amount { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; line-height: 1.2; }
+.pricing-amount span { font-size: 1rem; font-weight: 500; white-space: nowrap; }
+.pricing-saving { font-weight: 700; color: #a31515; }
+.pricing-cta { display: block; margin-top: auto; background: #b71c1c; color: #fff; border-radius: .75rem; padding: 1rem; text-align: center; font-weight: 700; }
+.pricing-cta:focus-visible { outline: 3px solid #3b1010; outline-offset: 3px; }
+.pricing-note a { text-decoration: underline; font-weight: 700; }
+@media (max-width: 640px) { .pricing-grid { grid-template-columns: 1fr; } .pricing-card { padding: 1.5rem; } }
