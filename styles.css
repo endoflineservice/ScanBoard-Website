@@ -1948,3 +1948,28 @@ body > div:first-of-type > footer {
   .app-window-caption { flex-wrap: wrap; }
   .app-window-caption > span:last-child { flex: 1 1 150px; }
 }
+
+
+.erp-callout {
+  max-width: 850px;
+  margin: 24px auto 0;
+  padding: clamp(18px, 3vw, 28px);
+  border: 2px solid #ffcdd2;
+  border-radius: 24px;
+  background: #fff5f5;
+  color: #8f1010;
+  text-align: center;
+  box-shadow: 0 8px 24px rgb(75 0 0 / 18%);
+}
+.erp-callout h2 {
+  margin: 0;
+  font-size: clamp(1.9rem, 4.5vw, 3.25rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.erp-callout p {
+  margin: 12px auto 0;
+  max-width: 48ch;
+  font-size: clamp(.9rem, 1.5vw, 1.1rem);
+  line-height: 1.5;
+}
